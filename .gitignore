@@ -1,0 +1,20 @@
+# Eclipse workspace
+bookstorebackend/.metadata/
+
+# Maven build files
+bookstorebackend/onlinebookstore/target/
+
+# Database credentials
+bookstorebackend/onlinebookstore/src/main/resources/application.properties
+
+# Frontend dependencies and build
+bookstorefrontend/node_modules/
+bookstorefrontend/dist/
+
+# IDE files
+.idea/
+.vscode/
+
+# Environment files
+.env
+.env.*
