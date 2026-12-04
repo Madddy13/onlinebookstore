@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import axios from "axios";
 import BookCard from "./components/BookCard";
 import AddBook from "./components/AddBook";
+import Navbar from "./components/Navbar";
 
 function App() {
 
@@ -51,13 +52,14 @@ function App() {
 };
 
   return (
-    <div className="min-h-screen bg-gray-100">
+    <div className="min-h-screen bg-purple-100">
 
-      <header className="bg-blue-600 text-white p-5">
+      {/* <header className="bg-blue-600 text-white p-5">
         <h1 className="text-2xl font-bold">
           Online Book Store
         </h1>
-      </header>
+      </header> */}
+      <Navbar />
 
       <main className="p-8 max-w-6xl mx-auto">
 

@@ -6,8 +6,7 @@ function AddBook({ onBookAdded }) {
   const [title, setTitle] = useState("");
   const [author, setAuthor] = useState("");
   const [price, setPrice] = useState("");
-
-  const handleSubmit = (event) => {
+  const handleSubmit = (event) =>{
 
     event.preventDefault();
 
