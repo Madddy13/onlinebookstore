@@ -1,5 +1,6 @@
 package com.example.demo.service;
 
+import java.util.HashMap;
 import java.util.List;
 
 import org.springframework.stereotype.Service;
@@ -12,14 +13,26 @@ import com.example.demo.repository.BookRepository;
 public class BookService {
 	private final BookRepository bookRepository;
 	
+	public HashMap<Books, Integer> cart = new HashMap<>();
+	
 	public BookService(BookRepository bookRepository)
 	{
 		this.bookRepository=bookRepository;
 	}
 	
+//	public void addToCart(Long id){
+//		Books book = getBookById(id);
+//		cart.put(book, cart.getOrDefault(book, 0)+1);
+//	}
+	
+//	public HashMap<Books, Integer> fullCart(){
+//		return cart;
+//	}
+	
 	public List<Books> getAllBooks() {
 	    return bookRepository.findAll();
 	}
+	
 	public Books getBookById(Long id) {
 	    return bookRepository.findById(id).orElseThrow(() ->
         new ResourceNotFoundException(
