@@ -11,6 +11,7 @@ export default function LandingPage() {
 
     return (
         <div className="flex flex-col min-h-screen bg-[oklch(90.1%_0.076_70.697)]">
+            <Navbar/>
             <header className="bg-coffee-300 flex">
                 <div className="flex gap-12 items-center justify-center text-center w-full">
                     <div className="flex flex-col gap-2">
